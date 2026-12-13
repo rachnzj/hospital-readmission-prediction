@@ -61,7 +61,7 @@ heterogeneity & individual effects:
   - (supplmentary) Individual Conditional Expectation (ICE) plots.
   - (supplmentary) SHAP analysis.
 
-Supplementary Experiments
+e) Supplementary Experiments
 - Class Imbalance techniques: Class weighting, random undersampling and random oversampling for LR
 - Calibration: Sigmoid and Isotonic probability calibration for RF
 
