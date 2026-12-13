@@ -46,13 +46,20 @@ Models were assessed across multiple dimensions:
 - Interpretability and model complexity.
 
 d) Model Interpretation
+
 Both inherent and post-hoc interpretation techniques were employed:
-- Logistic Regression coefficients and odds ratios.
-- Impurity-based feature importance.
-- Individual and grouped permutation importance.
-- Partial Dependence Plots (PDP).
-- (supplmentary) Individual Conditional Expectation (ICE) plots.
-- (supplmentary) SHAP analysis.
+
+feature importance:
+  - (post-hoc) Impurity-based feature importance for RF and GBC
+  - (post-hoc) Individual and grouped permutation importance.
+
+feature effects:
+  - Logistic Regression coefficients and odds ratios.
+  - (post-hoc) Partial Dependence Plots (PDP).
+
+heterogeneity & individual effects:
+  - (supplmentary) Individual Conditional Expectation (ICE) plots.
+  - (supplmentary) SHAP analysis.
 
 Supplementary Experiments
 - Class Imbalance techniques: Class weighting, random undersampling and random oversampling for LR
