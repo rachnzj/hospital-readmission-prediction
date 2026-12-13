@@ -79,11 +79,11 @@ c) Class Imbalance techniques
 - Class weighting, random undersampling and random oversampling did not demonstrate meaningful observed improvements in Logistic Regression's discriminatory performance.
 
 d) Probability Calibration
-- The original Random Forest systematically overestimated readmission probabilities hence we applied probability calibration
-- Sigmoid calibration reduced its test Brier score from approximately 0.2255 to 0.0789 while preserving discriminatory performance.
-- All three final candidate models subsequently achieved similar Brier scores, outperforming the naive prevalence baseline.
-
+- The original Random Forest systematically overestimated readmission probabilities hence i applied probability calibration.
+- All three final candidate models subsequently achieved similar Brier scores, outperforming the naive prevalence baseline. However, Sigmoid calibration was able to reduce Brier score while preserving discriminatory performance.
+  
 e) Operational Considerations
+
 At their selected classification thresholds:
 - Gradient Boosting identified the largest number of subsequently readmitted patients.
 - Calibrated Random Forest generated the lowest potential intervention workload.
@@ -91,7 +91,8 @@ At their selected classification thresholds:
 The preferred model depends on hospital resource constraints, intervention effectiveness and the relative consequences of false positives and false negatives.
 
 ## 5. Final Model Selection
-Selected model: Logistic Regression (L1 Regularisation, C = 1, Class weighting = None, Classification Threshold = 0.10)
+
+**Selected model: Logistic Regression (L1 Regularisation, C = 1, Class weighting = None, Classification Threshold = 0.10)**
 - Although Gradient Boosting achieved better observed predictive performance, Logistic Regression was selected by prioritising inherent interpretability and model simplicity while accepting slightly lower observed predictive performance.
 - This decision was guided by the principle of parsimony and represents a qualitative trade-off rather than a demonstrated statistical or clinical advantage.
 
