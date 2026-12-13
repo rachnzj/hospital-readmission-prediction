@@ -27,6 +27,7 @@ a) Data Cleaning and Feature Engineering
 - Construction of reusable preprocessing and modelling pipelines.
 
 b) Model Development
+
 Three classification algorithms were investigated:
 - Logistic Regression (LR)
 - Random Forest (RF)
@@ -36,8 +37,8 @@ Hyperparameter optimisation was conducted using five-fold stratified cross-valid
 Classification thresholds were optimised using out-of-fold predictions to maximise F1 score.
 
 c) Model Evaluation
-Models were assessed across multiple dimensions:
 
+Models were assessed across multiple dimensions:
 - Discrimination: Average Precision and ROC-AUC.
 - Classification: Precision, recall, F1 score and accuracy.
 - Probability prediction quality: Brier score and calibration curves.
