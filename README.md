@@ -101,3 +101,18 @@ The preferred model depends on hospital resource constraints, intervention effec
 - Exclusion of subsequent patient encounters to ensure independence of observations
 - Classification thresholds not optimised against actual clinical/operational costs and benefits.
 
+## 7. Live Application
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://hospital-readmission-prediction-testing.streamlit.app/)
+
+In my attempts to learn about deployment of ML tools, I created an interactive Streamlit application (with help from ChatGPT) to predict 30-day hospital readmission according to given user inputs on patient information.
+
+The application features:
+- Interactive patient information inputs.
+- Automated feature engineering.
+- Logistic Regression inference.
+- Predicted readmission probabilities.
+- Classification using an optimised threshold of 0.10.
+
+**NOTE:** This application is an educational proof
+of concept and is not a clinically validated tool.
+Use fictional patient information only.
